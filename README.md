@@ -64,6 +64,18 @@ A SQL project showcasing data analysis skills.
 
 [🔗 Code](https://github.com/akmalkhangzp2233/sql_project_data_analyst)
 
+#### 🗄️ Int_SQL_Project
+
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=akmalkhangzp2233&repo=Int_SQL_Project&theme=nord&border_color=7dd3fc&title_color=7dd3fc)](https://github.com/akmalkhangzp2233/Int_SQL_Project)
+
+An intermediate SQL project focused on data analysis techniques.
+
+| Layer         | Technology |
+|---------------|------------|
+| Database      | SQL        |
+
+[🔗 Code](https://github.com/akmalkhangzp2233/Int_SQL_Project)
+
 ---
 
 ### 🛠️ Tech Stack
