@@ -4,20 +4,20 @@
 
 <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&height=100&lines=%24+whoami;%3E+Md+Akmal+Khan+%7C+Data+Analyst;%24+cat+tech_stack.txt;%3E+Python+%C2%B7+SQL+%C2%B7+Power+BI+%C2%B7+PostgreSQL+%C2%B7+Excel;%24+.%2Fdeploy+--project+Int_SQL_Project" alt="Typing SVG" />
 
-### `$ whoami --details`
+### 🧾 Quick Info
 
 ![Degree](https://img.shields.io/badge/Degree-B.Tech_CSE-22D3EE?style=flat-square&labelColor=0D1117)
 ![University](https://img.shields.io/badge/University-AKTU-22D3EE?style=flat-square&labelColor=0D1117)
 ![Location](https://img.shields.io/badge/Location-Lucknow%2C_India-22D3EE?style=flat-square&labelColor=0D1117)
 
-### `$ ./connect.sh --quick-links`
+### 🔗 Quick Links
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-22D3EE?style=for-the-badge&logo=linkedin&logoColor=0D1117)](https://linkedin.com/in/akmal-khan-110190385)
 [![Email](https://img.shields.io/badge/Email-22D3EE?style=for-the-badge&logo=gmail&logoColor=0D1117)](mailto:akmalkhangzp@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-22D3EE?style=for-the-badge&logo=github&logoColor=0D1117)](https://github.com/akmalkhangzp2233)
 [![Instagram](https://img.shields.io/badge/Instagram-22D3EE?style=for-the-badge&logo=instagram&logoColor=0D1117)](https://www.instagram.com/___btwimakmal___/)
 
-### `$ curl visitor-stats`
+### 👀 Profile Stats
 
 [![Profile Views](https://komarev.com/ghpvc/?username=akmalkhangzp2233&color=22D3EE&style=flat-square&label=Profile+Views)](https://github.com/akmalkhangzp2233)
 [![Followers](https://img.shields.io/github/followers/akmalkhangzp2233?color=22D3EE&style=flat-square&label=Followers&logo=github&logoColor=0D1117)](https://github.com/akmalkhangzp2233?tab=followers)
@@ -26,7 +26,7 @@
 
 ---
 
-### `$ cat about.md`
+### 👨‍💻 About Me
 
 Computer Science undergraduate at AKTU who turns messy, raw datasets into clear, decision-ready insights using SQL, Python, and Power BI. Currently interning as a Data Analyst at Mehreen Infotech, building dashboards and automating reporting across a multi-department sales operation, alongside hands-on AI strategy research for the nonprofit sector.
 
@@ -42,14 +42,14 @@ OPEN_TO    = "Data Analyst / Data Analyst Intern roles"
 
 <div align="center">
 
-### `$ ls tech_stack/`
+### 🛠️ Tech Stack
 
 ![Skills](https://skillicons.dev/icons?i=python)
 ![Skills](https://skillicons.dev/icons?i=postgresql,git,github,vscode)
 
 *Excel, Power BI & Tableau aren't part of skillicons.dev's icon set — see the badges below and Featured Projects for hands-on proof.*
 
-### `$ grep -r "expertise" .`
+### 🎯 Specialties
 
 ![Excel](https://img.shields.io/badge/Excel-22D3EE?style=for-the-badge&logo=microsoftexcel&logoColor=0D1117)
 ![Power BI](https://img.shields.io/badge/Power_BI-22D3EE?style=for-the-badge&logo=powerbi&logoColor=0D1117)
@@ -62,7 +62,7 @@ OPEN_TO    = "Data Analyst / Data Analyst Intern roles"
 
 ---
 
-### `$ cat expertise.json | jq`
+### 📋 Areas of Expertise
 
 | Domain | Proficiency | Details |
 |---|---|---|
@@ -75,7 +75,7 @@ OPEN_TO    = "Data Analyst / Data Analyst Intern roles"
 
 ---
 
-### `$ ls projects/ --featured`
+### 🚀 Featured Projects
 
 <details open>
 <summary><strong>🗄️ Int_SQL_Project — Customer Segmentation & Churn Analysis</strong></summary>
@@ -112,7 +112,7 @@ OPEN_TO    = "Data Analyst / Data Analyst Intern roles"
 
 ---
 
-### `$ git log --experience --reverse`
+### 💼 Experience
 
 #### Mehreen Infotech Pvt Ltd — Data Analyst (Intern)
 `Apr 2026 – Present · Lucknow`
@@ -136,7 +136,7 @@ OPEN_TO    = "Data Analyst / Data Analyst Intern roles"
 
 ---
 
-### `$ cat achievements.log`
+### 🏅 Achievements
 
 <div align="center">
 <table>
@@ -153,11 +153,11 @@ OPEN_TO    = "Data Analyst / Data Analyst Intern roles"
 
 <div align="center">
 
-### `$ cat education.yaml`
+### 🎓 Education
 
 [![Education](https://img.shields.io/badge/B.Tech_CSE-AKTU_(2023--Present)-22D3EE?style=for-the-badge&labelColor=0D1117)](https://github.com/akmalkhangzp2233)
 
-### `$ ./analytics.sh --stats`
+### 📊 GitHub Analytics
 
 <table>
 <tr>
@@ -168,15 +168,15 @@ OPEN_TO    = "Data Analyst / Data Analyst Intern roles"
 
 <img src="https://streak-stats.demolab.com/?user=akmalkhangzp2233&theme=transparent&hide_border=true&background=0D1117&stroke=22D3EE&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=FFFFFF&dates=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF" />
 
-### `$ ls -la trophies/`
+### 🏆 Trophies
 
 <img src="https://github-profile-trophy.vercel.app/?username=akmalkhangzp2233&no-frame=true&no-bg=true&column=7&margin-w=8&title_color=22D3EE&text_color=FFFFFF&icon_color=22D3EE" />
 
-### `$ git log --graph --activity`
+### 📈 Contribution Activity
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=akmalkhangzp2233&bg_color=0D1117&color=22D3EE&line=22D3EE&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
-### `$ ./summary_report.sh`
+### 📌 Summary
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akmalkhangzp2233&theme=github_dark" width="100%"/>
 
@@ -191,7 +191,7 @@ OPEN_TO    = "Data Analyst / Data Analyst Intern roles"
 </tr>
 </table>
 
-### `$ ./contribution_snake.sh --render`
+### 🐍 Contribution Snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akmalkhangzp2233/akmalkhangzp2233/output/github-contribution-grid-snake-dark.svg">
@@ -202,7 +202,7 @@ OPEN_TO    = "Data Analyst / Data Analyst Intern roles"
 
 ---
 
-### `$ cat current_focus.yaml`
+### 🎯 Current Focus
 
 ```yaml
 current_focus:
@@ -216,7 +216,7 @@ current_focus:
 
 <div align="center">
 
-### `$ ./connect.sh --all`
+### 🤝 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-22D3EE?style=for-the-badge&logo=linkedin&logoColor=0D1117)](https://linkedin.com/in/akmal-khan-110190385)
 [![Email](https://img.shields.io/badge/Email-22D3EE?style=for-the-badge&logo=gmail&logoColor=0D1117)](mailto:akmalkhangzp@gmail.com)
