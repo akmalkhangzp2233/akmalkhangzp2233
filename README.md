@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0D1117,100:22D3EE&height=220&section=header&text=Md%20Akmal%20Khan&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Data%20Analyst%20%7C%20SQL%20%C2%B7%20Python%20%C2%B7%20Power%20BI%20%C2%B7%20Turning%20Raw%20Data%20Into%20Decisions&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:22D3EE&height=200&text=Md%20Akmal%20Khan&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Data%20Analyst%20%7C%20SQL%20%C2%B7%20Python%20%C2%B7%20Power%20BI%20%C2%B7%20Turning%20Raw%20Data%20Into%20Decisions&descAlignY=65&descSize=16" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&height=100&lines=%24+whoami;%3E+Md+Akmal+Khan+%7C+Data+Analyst;%24+cat+tech_stack.txt;%3E+Python+%C2%B7+SQL+%C2%B7+Power+BI+%C2%B7+PostgreSQL+%C2%B7+Excel;%24+.%2Fdeploy+--project+Int_SQL_Project" alt="Typing SVG" />
 
