@@ -78,6 +78,34 @@ OPEN_TO    = "Data Analyst / Data Analyst Intern roles"
 ### 🚀 Featured Projects
 
 <details open>
+<summary><strong>🌾 Seasonal Agriculture Performance Analysis</strong></summary>
+
+🔗 [View Repository](https://github.com/akmalkhangzp2233/-Seasonal-Agriculture-Performance-Analysis)
+
+</details>
+
+<details open>
+<summary><strong>📊 Power BI Dashboard</strong></summary>
+
+🔗 [View Repository](https://github.com/akmalkhangzp2233/Power-BI-Dashboard)
+
+</details>
+
+<details open>
+<summary><strong>🚗 Car Market Trends Analysis</strong></summary>
+
+🔗 [View Repository](https://github.com/akmalkhangzp2233/Car-Market-Trends-Analysis)
+
+</details>
+
+<details open>
+<summary><strong>💰 Financial Guard AI</strong></summary>
+
+🔗 [View Repository](https://github.com/akmalkhangzp2233/Financial-Guard-AI)
+
+</details>
+
+<details>
 <summary><strong>🗄️ Int_SQL_Project — Customer Segmentation & Churn Analysis</strong></summary>
 
 | Stack | Scale | Impact |
